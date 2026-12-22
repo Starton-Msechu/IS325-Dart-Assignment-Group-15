@@ -37,7 +37,7 @@ dart --version
 
 ```bash
 git clone https://github.com/Starton-Msechu/IS325-Dart-Assignment-Group-01.git
-cd IS325-Dart-Assignment-Group-01
+cd IS325-Dart-Assignment-Group-15
 ```
 
 2. Run any question with `dart run`:

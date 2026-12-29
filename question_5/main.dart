@@ -22,7 +22,7 @@ class Student {
 void main() {
   List<Student> students = [
     Student('Msechu Starton Sosthenes', '33265/T.2024', 21, 'BSc Information Systems'),
-    Student('Mrema Nolan Davis', '33296/T.2024', 22, 'BSc Information Systems'),
+    Student('Mrema Nolan Davis', '33696/T.2024', 22, 'BSc Computer Systems and Networks'),
     Student('Andrew Geofrey John', '33290/T.2024', 22, 'BSc Information Systems'),
     Student('Amina Juma', '33241/T.2024', 21, 'BSc Computer Science'),
     Student('Baraka Mollel', '33318/T.2024', 23, 'BSc Software Engineering'),

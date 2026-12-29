@@ -1,5 +1,4 @@
-// Question 4: Working with a List of student names
-// Stores ten names, displays them, searches for one, and sorts them.
+
 
 void main() {
   List<String> students = [
@@ -15,18 +14,18 @@ void main() {
     'Kelvin',
   ];
 
-  // 1. Display all student names
+
   print('All students:');
   for (int i = 0; i < students.length; i++) {
     print('  ${i + 1}. ${students[i]}');
   }
 
-  // 2. Search for particular students (one that exists, one that does not)
+  
   print('');
   searchStudent(students, 'Juma');
   searchStudent(students, 'Peter');
 
-  // 3. Sort the names alphabetically (on a copy, so the original order is kept)
+  
   List<String> sorted = List.from(students);
   sorted.sort();
 
@@ -36,7 +35,7 @@ void main() {
   }
 }
 
-// Searches the list for a name (ignoring upper/lower case) and prints the result.
+
 void searchStudent(List<String> students, String target) {
   int index = students.indexWhere(
       (name) => name.toLowerCase() == target.toLowerCase());

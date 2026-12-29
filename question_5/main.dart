@@ -1,6 +1,4 @@
-// Question 5: Student class
-// Defines a Student class with a constructor and a method to display
-// student information, then creates five Student objects.
+
 
 class Student {
   String name;
@@ -8,10 +6,10 @@ class Student {
   int age;
   String course;
 
-  // Constructor
+  
   Student(this.name, this.registrationNumber, this.age, this.course);
 
-  // Method to display student information
+  
   void displayInfo() {
     print('Name                : $name');
     print('Registration Number : $registrationNumber');
